@@ -1,8 +1,8 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.5",
+	"EngineAssociation": "{DD74B924-474C-F075-E935-67B41D94E073}",
 	"Category": "",
-	"Description": "CIPHER — Season 1: Dead Air. A photoreal, navigable Cold War signals-bunker escape adventure. Amnesiac codebreaker escapes room by room by finding passwords from clues.",
+	"Description": "CIPHER - Season 1: Dead Air. A photoreal, navigable Cold War signals-bunker escape adventure. Amnesiac codebreaker escapes room by room by finding passwords from clues.",
 	"Modules": [
 		{
 			"Name": "CIPHER",
@@ -22,7 +22,29 @@
 		{
 			"Name": "ModelingToolsEditorMode",
 			"Enabled": true,
-			"TargetAllowList": [ "Editor" ]
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "ActorModifier",
+			"Enabled": true
+		},
+		{
+			"Name": "ActorModifierCore",
+			"Enabled": true
+		},
+		{
+			"Name": "EditorToolset",
+			"Enabled": true
+		},
+		{
+			"Name": "GASToolsets",
+			"Enabled": true
+		},
+		{
+			"Name": "StateTreeToolset",
+			"Enabled": true
 		}
 	]
 }

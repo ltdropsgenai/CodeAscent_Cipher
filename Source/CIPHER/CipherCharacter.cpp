@@ -7,6 +7,8 @@
 #include "EnhancedInputComponent.h"
 #include "EnhancedInputSubsystems.h"
 #include "Kismet/GameplayStatics.h"
+#include "Engine/OverlapResult.h" // FOverlapResult (UE5 moved it out of EngineTypes.h)
+#include "Engine/Engine.h"        // GEngine on-screen prompts (greybox)
 
 ACipherCharacter::ACipherCharacter()
 {
@@ -58,6 +60,40 @@ void ACipherCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputCom
 		if (MoveAction)     EIC->BindAction(MoveAction, ETriggerEvent::Triggered, this, &ACipherCharacter::Move);
 		if (LookAction)     EIC->BindAction(LookAction, ETriggerEvent::Triggered, this, &ACipherCharacter::Look);
 		if (InteractAction) EIC->BindAction(InteractAction, ETriggerEvent::Started, this, &ACipherCharacter::DoInteract);
+	}
+
+	// Legacy fallback (keyboard+mouse+gamepad) — works with zero editor setup.
+	PlayerInputComponent->BindAxis(TEXT("Cipher_MoveForward"), this, &ACipherCharacter::MoveForwardLegacy);
+	PlayerInputComponent->BindAxis(TEXT("Cipher_MoveRight"), this, &ACipherCharacter::MoveRightLegacy);
+	PlayerInputComponent->BindAxis(TEXT("Cipher_Turn"), this, &APawn::AddControllerYawInput);
+	PlayerInputComponent->BindAxis(TEXT("Cipher_LookUp"), this, &APawn::AddControllerPitchInput);
+	PlayerInputComponent->BindAction(TEXT("Cipher_Interact"), IE_Pressed, this, &ACipherCharacter::InteractLegacy);
+}
+
+void ACipherCharacter::MoveForwardLegacy(float Value)
+{
+	if (Controller && Value != 0.0f)
+	{
+		const FRotator YawRot(0.0f, Controller->GetControlRotation().Yaw, 0.0f);
+		AddMovementInput(FRotationMatrix(YawRot).GetUnitAxis(EAxis::X), Value);
+	}
+}
+
+void ACipherCharacter::MoveRightLegacy(float Value)
+{
+	if (Controller && Value != 0.0f)
+	{
+		const FRotator YawRot(0.0f, Controller->GetControlRotation().Yaw, 0.0f);
+		AddMovementInput(FRotationMatrix(YawRot).GetUnitAxis(EAxis::Y), Value);
+	}
+}
+
+void ACipherCharacter::InteractLegacy()
+{
+	AActor* Focus = FocusedActor.Get();
+	if (Focus && Focus->Implements<UInteractable>())
+	{
+		IInteractable::Execute_Interact(Focus, this);
 	}
 }
 
@@ -140,6 +176,17 @@ void ACipherCharacter::UpdateFocus()
 		else
 		{
 			OnFocusChanged(nullptr, FText::GetEmpty(), ECipherFocus::None);
+		}
+	}
+
+	// Greybox on-screen prompt (refreshed each tick; clears when you walk away)
+	// until the UMG HUD exists.
+	if (GEngine)
+	{
+		if (AActor* F = FocusedActor.Get())
+		{
+			GEngine->AddOnScreenDebugMessage(777, 0.2f, FColor::Green,
+				FString::Printf(TEXT("[E]  %s"), *IInteractable::Execute_GetFocusPrompt(F).ToString()));
 		}
 	}
 }

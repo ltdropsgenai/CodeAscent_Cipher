@@ -58,6 +58,11 @@ protected:
 	void Look(const FInputActionValue& Value);
 	void DoInteract(const FInputActionValue& Value);
 
+	// Legacy axis/action fallbacks so keyboard+mouse works with no editor setup.
+	void MoveForwardLegacy(float Value);
+	void MoveRightLegacy(float Value);
+	void InteractLegacy();
+
 	void UpdateFocus();
 
 	UPROPERTY() TWeakObjectPtr<AActor> FocusedActor;
