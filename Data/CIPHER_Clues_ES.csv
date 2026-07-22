@@ -1,0 +1,13 @@
+Name,ClueId,RoomId,Title,Body,Fragment,PointsToId,bIsDecoy
+clipboard,clipboard,airlock,"El Registro de Turnos","El indicativo esta tachado - seis casillas vacias. Una esquina rota muestra dos letras: C N. Debajo: el resto, preguntale a la cinta.",CN,recorder,False
+recorder,recorder,airlock,"La Grabadora","Una grabadora de cinta, a medio enrollar. Cinta guia marcada con lapiz graso: una letra - O. Un garabato: los cristales guardan las dos siguientes.",O,rack,False
+rack,rack,airlock,"El Bastidor Transmisor","Dos cristales de cuarzo encajados, cada uno grabado con una letra: A y L. Una etiqueta se despega: el ave esta en las taquillas.",AL,locker,False
+locker,locker,airlock,"El Parche de la Taquilla","Un parche cosido a la puerta - un halcon en picado - con una inicial bajo el ala: F. Un halcon. Seis letras. Ya las tienes todas.",F,,False
+log,log,switchboard,"El Cuaderno de Guardia","Una orden permanente: la centralita responde al NOMBRE DE ESCUCHA, nunca al operador que firma la hoja. Un sello seco dice: E A.",EA,jackfield,False
+jackfield,jackfield,switchboard,"El Panel de Conexiones","Una linea troncal lleva un casquillo de laton grabado: O C. En tiza sobre el marco: los auriculares saben las dos ultimas.",OC,headset,False
+headset,headset,switchboard,"Los Auriculares","Pegado dentro del casco, un trozo de registro: R L. Debajo: CAROLE tenia la guardia nocturna - mira su placa.",RL,nameplate,False
+nameplate,nameplate,switchboard,"La Placa","Una placa: OPERADORA CAROLE - TURNO TS. Tentador. Pero el cuadro responde a lo que OYE, no a quien se sentaba aqui. T y S son un codigo de turno, no el indicativo.",TS,,True
+codebook,codebook,crypto,"El Libro de Claves","La linea de FALCON esta rodeada en rojo: estacion hermana, el puesto meteorologico, la serena, un martin pescador. Primeras letras: N Y O.",NYO,wheel,False
+wheel,wheel,crypto,"La Rueda de Cifrado","El disco fijado en un par de letras bajo la marca indice: H C. Grabado en el borde: la maquina lo termina.",HC,machine,False
+machine,machine,crypto,"La Maquina de Cifrado","El tablero de lamparas congelado a media palabra, dos aun tenues: A y L. Una etiqueta: la caja fuerte es un callejon sin salida - solo palabra clave.",AL,safe,False
+safe,safe,crypto,"La Caja Fuerte","Estarcido sobre el dial: serie EK, solo inventario. Estas letras - E, K - son un codigo de existencias, no el indicativo.",EK,,True

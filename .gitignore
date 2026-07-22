@@ -1,0 +1,11 @@
+# Unreal Engine generated / build artifacts
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.xcodeproj/
+*.xcworkspace/
+# Keep: Source/, Config/, Content/, Data/, *.uproject

@@ -1,0 +1,4 @@
+Name,RoomId,DisplayName,AnchorClueId,Password,LockHint,NextLevel,bIsFinal
+airlock,airlock,"Level 1 - The Airlock",clipboard,FALCON,"The station's watchbird - six letters.",L_Switchboard,False
+switchboard,switchboard,"Level 1 - The Switchboard",log,ORACLE,"The listening name - six letters. Not the operator's.",L_Crypto,False
+crypto,crypto,"Level 1 - The Cryptography Office",codebook,HALCYON,"The sister-station's callsign - a kingfisher. Seven letters.",,True

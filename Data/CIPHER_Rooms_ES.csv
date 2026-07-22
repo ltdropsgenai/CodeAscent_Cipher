@@ -1,0 +1,4 @@
+Name,RoomId,DisplayName,AnchorClueId,Password,LockHint,NextLevel,bIsFinal
+airlock,airlock,"Nivel 1 - La Esclusa",clipboard,FALCON,"El ave centinela de la estacion - seis letras.",L_Switchboard,False
+switchboard,switchboard,"Nivel 1 - La Centralita",log,ORACLE,"El nombre de escucha - seis letras. No el del operador.",L_Crypto,False
+crypto,crypto,"Nivel 1 - La Oficina de Criptografia",codebook,HALCYON,"El indicativo de la estacion hermana - un martin pescador. Siete letras.",,True

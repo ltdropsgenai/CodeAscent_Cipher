@@ -1,0 +1,13 @@
+Name,ClueId,RoomId,Title,Body,Fragment,PointsToId,bIsDecoy
+clipboard,clipboard,airlock,"Le Registre de Service","L'indicatif est rature - six cases vides. Un coin dechire montre deux lettres : C N. En dessous : le reste, demande a la bande.",CN,recorder,False
+recorder,recorder,airlock,"Le Magnetophone","Un magnetophone a bobines, a moitie enroule. Amorce de bande au crayon gras : une lettre - O. Un gribouillis : les cristaux gardent les deux suivantes.",O,rack,False
+rack,rack,airlock,"La Baie d'Emission","Deux cristaux de quartz enfiches, chacun grave d'une lettre : A et L. Une etiquette se decolle : l'oiseau est sur les casiers.",AL,locker,False
+locker,locker,airlock,"L'Ecusson du Casier","Un ecusson cousu sur la porte - un faucon en pique - avec une initiale sous l'aile : F. Un faucon. Six lettres. Tu les as toutes.",F,,False
+log,log,switchboard,"Le Journal de Quart","Une consigne permanente : le standard repond au NOM D'ECOUTE, jamais a l'operateur qui signe la feuille. Un tampon sec indique : E A.",EA,jackfield,False
+jackfield,jackfield,switchboard,"Le Champ de Jacks","Une ligne principale porte une bague de laiton gravee : O C. A la craie sur le bati : le casque connait les deux dernieres.",OC,headset,False
+headset,headset,switchboard,"Le Casque","Colle dans l'ecouteur, un bout de journal : R L. En dessous : CAROLE avait le quart de nuit - regarde sa plaque.",RL,nameplate,False
+nameplate,nameplate,switchboard,"La Plaque","Une plaque : OPERATRICE CAROLE - QUART TS. Tentant. Mais le tableau repond a ce qu'il ENTEND, pas a qui s'asseyait ici. T et S sont un code de quart, pas l'indicatif.",TS,,True
+codebook,codebook,crypto,"Le Livre de Codes","La ligne de FALCON est cerclee de rouge : station soeur, le poste meteo, la sereine, un martin-pecheur. Premieres lettres : N Y O.",NYO,wheel,False
+wheel,wheel,crypto,"La Roue de Chiffrement","Le disque regle sur une paire de lettres sous le repere : H C. Grave sur le bord : la machine l'acheve.",HC,machine,False
+machine,machine,crypto,"La Machine a Chiffrer","Le tableau lumineux fige en pleine phrase, deux lampes faibles : A et L. Une etiquette : le coffre est une impasse - mot de code seulement.",AL,safe,False
+safe,safe,crypto,"Le Coffre Mural","Au pochoir au-dessus du cadran : serie EK, inventaire seulement. Ces lettres - E, K - sont un code de stock, pas l'indicatif.",EK,,True

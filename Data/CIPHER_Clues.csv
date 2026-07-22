@@ -1,0 +1,13 @@
+Name,ClueId,RoomId,Title,Body,Fragment,PointsToId,bIsDecoy
+clipboard,clipboard,airlock,"The Duty Roster","The station's callsign is inked out - six empty boxes. A torn corner shows two letters: C N. Underneath: the rest, ask the tape.",CN,recorder,False
+recorder,recorder,airlock,"The Tape Deck","A reel-to-reel, half spooled. Leader tape marked in grease pencil with a single letter - O. A scrawl: crystals hold the next two.",O,rack,False
+rack,rack,airlock,"The Transmitter Rack","Two quartz crystals sit socketed, each etched with a letter: A and L. A peeling label: bird's on the lockers.",AL,locker,False
+locker,locker,airlock,"The Locker Patch","A unit patch sewn to the door - a falcon in a full dive - with one initial beneath the wing: F. A falcon. Six letters. You have them all.",F,,False
+log,log,switchboard,"The Watch Log","A standing order: the switchboard answers to the LISTENING NAME, never the operator who signs the sheet. A dry stamp reads: E A.",EA,jackfield,False
+jackfield,jackfield,switchboard,"The Patch Field","One trunk line wears a brass ferrule stamped O C. Chalked on the frame: headset knows the last two.",OC,headset,False
+headset,headset,switchboard,"The Headset","Taped inside the earcup, a scrap of log: R L. Beneath it: CAROLE had the night watch - ask her plate.",RL,nameplate,False
+nameplate,nameplate,switchboard,"The Nameplate","A desk plate: OPERATOR CAROLE - SHIFT TS. Tempting. But the board answers to what it HEARS, not who sat here. T and S are a shift code, not the callsign.",TS,,True
+codebook,codebook,crypto,"The Codebook","FALCON's line is circled in red: sister-station, the weather post, the calm one, a kingfisher. The entry's first letters: N Y O.",NYO,wheel,False
+wheel,wheel,crypto,"The Cipher Wheel","The disk is set to a two-letter pair under the index mark: H C. Scratched into the rim: the machine finishes it.",HC,machine,False
+machine,machine,crypto,"The Cipher Machine","The lampboard is frozen mid-message, two lamps still lit: A and L. A tag: the safe is a dead end - codeword only, no ledger.",AL,safe,False
+safe,safe,crypto,"The Wall Safe","Stencilled above the dial: EK-series, inventory only. These letters - E, K - are a stock code, not the callsign.",EK,,True

@@ -1,0 +1,4 @@
+Name,RoomId,DisplayName,AnchorClueId,Password,LockHint,NextLevel,bIsFinal
+airlock,airlock,"Niveau 1 - Le Sas",clipboard,FALCON,"L'oiseau de guet de la station - six lettres.",L_Switchboard,False
+switchboard,switchboard,"Niveau 1 - Le Standard",log,ORACLE,"Le nom d'ecoute - six lettres. Pas celui de l'operateur.",L_Crypto,False
+crypto,crypto,"Niveau 1 - Le Bureau du Chiffre",codebook,HALCYON,"L'indicatif de la station soeur - un martin-pecheur. Sept lettres.",,True
